@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140" viewBox="0 0 480 140" role="img" aria-labelledby="t">
+  <title id="t">Senda Serrana</title>
+  <rect width="480" height="140" rx="16" fill="#1f4d3a"/>
+  <circle cx="86" cy="48" r="14" fill="#f2c14e"/>
+  <polygon points="24,112 70,52 96,86 116,64 156,112" fill="#e8efe9"/>
+  <polygon points="70,52 80,65 70,63 62,66" fill="#ffffff"/>
+  <text x="176" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#ffffff">Senda</text>
+  <text x="176" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#f2c14e">Serrana</text>
+</svg>
