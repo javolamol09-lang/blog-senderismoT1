@@ -2,6 +2,7 @@
 
 Nombre y apellidos: Javier Olaya Molina
 Grupo: 2º DAW
+Enlace Github-pages: https://javolamol09-lang.github.io/blog-senderismoT1/
 
 ## 1. Pesos antes y después
 
